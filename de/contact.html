@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kontaktieren Sie uns | Life@Lean</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Zum Hauptinhalt springen</a>
+
+    <header class="main-header">
+      <nav class="navbar" aria-label="Hauptnavigation">
+        <div class="nav-container">
+          <a
+            href="index.html"
+            class="nav-logo"
+            aria-label="Life@Lean Startseite"
+          >
+            <span class="logo-triangle">◢</span>
+            <span class="logo-text">Life@Lean</span>
+          </a>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="nav-link">Über uns</a></li>
+            <li><a href="shop.html" class="nav-link">Shop</a></li>
+            <li>
+              <a href="contact.html" class="nav-link active-link">Kontakt</a>
+            </li>
+
+            <li class="dropdown">
+              <button
+                class="dropbtn"
+                aria-haspopup="true"
+                aria-expanded="false"
+              >
+                Rechtliche Hinweise ▾
+              </button>
+              <ul class="dropdown-content">
+                <li><a href="legal/accessibility.html">Barrierefreiheit</a></li>
+                <li><a href="legal/copyright.html">Urheberrecht</a></li>
+                <li><a href="legal/license.html">Lizenz</a></li>
+                <li><a href="legal/privacy.html">Datenschutz</a></li>
+                <li><a href="legal/impressum.html">Impressum</a></li>
+                <li><a href="legal/agb.html">AGB</a></li>
+              </ul>
+            </li>
+
+            <li
+              class="lang-switcher"
+              style="
+                margin-left: 20px;
+                border-left: 1px solid #cbd5e1;
+                padding-left: 20px;
+              "
+            >
+              <a
+                href="../contact.html"
+                style="color: #64748b; text-decoration: none"
+                >EN</a
+              >
+              <span style="color: #cbd5e1">|</span>
+              <a
+                href="contact.html"
+                style="
+                  font-weight: bold;
+                  color: var(--text-main);
+                  text-decoration: none;
+                "
+                >DE</a
+              >
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content" class="legal-page">
+      <section class="content-card">
+        <h1>Kontaktieren Sie unser Team</h1>
+        <p class="intro-text">
+          Haben Sie Fragen zu unserer Telemetrie-Tracking-Hardware oder unserer
+          Cloud-Plattform? Senden Sie uns direkt eine Nachricht und unser
+          Support-Team wird sich so schnell wie möglich bei Ihnen melden.
+        </p>
+
+        <form
+          action="#"
+          method="POST"
+          class="contact-form"
+          onsubmit="
+            event.preventDefault();
+            alert('Vielen Dank! Ihre Nachricht wurde erfolgreich übermittelt.');
+          "
+        >
+          <div class="form-group">
+            <label for="user-name"
+              >Vollständiger Name <span style="color: #e53e3e">*</span></label
+            >
+            <input
+              type="text"
+              id="user-name"
+              name="name"
+              class="form-input"
+              required
+              autocomplete="name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="user-email"
+              >E-Mail-Adresse <span style="color: #e53e3e">*</span></label
+            >
+            <input
+              type="email"
+              id="user-email"
+              name="email"
+              class="form-input"
+              required
+              autocomplete="email"
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="message-subject"
+              >Betreff <span style="color: #e53e3e">*</span></label
+            >
+            <input
+              type="text"
+              id="message-subject"
+              name="subject"
+              class="form-input"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="user-message"
+              >Ihre Nachricht <span style="color: #e53e3e">*</span></label
+            >
+            <textarea
+              id="user-message"
+              name="message"
+              class="form-input"
+              rows="6"
+              required
+            ></textarea>
+          </div>
+
+          <div
+            class="form-group checkbox-group"
+            style="
+              display: flex;
+              align-items: flex-start;
+              gap: 10px;
+              margin-bottom: 20px;
+            "
+          >
+            <input
+              type="checkbox"
+              id="privacy-consent"
+              name="privacy_consent"
+              required
+              style="margin-top: 5px"
+            />
+            <label
+              for="privacy-consent"
+              style="font-size: 0.9rem; font-weight: normal; line-height: 1.4"
+            >
+              Ich habe die
+              <a
+                href="legal/privacy.html"
+                target="_blank"
+                style="
+                  color: var(--pastel-lavender);
+                  text-decoration: underline;
+                "
+                >Datenschutzerklärung</a
+              >
+              gelesen und akzeptiere sie. Ich willige ein, dass Life@Lean meinen
+              Namen und meine E-Mail-Adresse zum Zweck der Beantwortung meiner
+              Anfrage erhebt.
+              <span style="color: #e53e3e">*</span>
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn">Nachricht senden</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="../js/script.js"></script>
+  </body>
+</html>
